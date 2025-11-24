@@ -1,0 +1,87 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* ... existing styles ... */
+
+/* Responsive cho đồng hồ và stats */
+@media (max-width: 768px) {
+  /* Stack đồng hồ và stats trên mobile */
+  .fixed.top-4.left-4,
+  .fixed.top-4.right-4 {
+    position: fixed;
+    max-width: calc(100vw - 2rem);
+  }
+  
+  .fixed.top-4.left-4 {
+    top: 1rem;
+    left: 1rem;
+    right: auto;
+  }
+  
+  .fixed.top-4.right-4 {
+    top: 1rem;
+    right: 1rem;
+    left: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Mobile: Stack vertically */
+  .fixed.top-4.left-4 {
+    width: calc(100vw - 2rem);
+    max-width: 340px;
+  }
+  
+  .fixed.top-4.right-4 {
+    top: auto;
+    bottom: 120px;
+    right: 1rem;
+    width: calc(100vw - 2rem);
+    max-width: 340px;
+  }
+}
+
+/* Clock animation enhancements */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
